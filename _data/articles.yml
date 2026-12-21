@@ -1,12 +1,12 @@
 - title: Building a Resilient On-Call Culture
-  excerpt: "On-call isn't just alert response — it's building a blameless, high-trust team that learns from production incidents fast."
+  excerpt: "On-call isn't just alert response; it's building a blameless, high-trust team that learns from production incidents fast."
   tags: [SRE, On-Call, Incident Management, Engineering Culture, MTTD, MTTR]
   readTime: 5 min
   date: 2024-08-23
   url: "https://medium.com/@arjunrao87/how-to-build-a-healthy-on-call-culture-e6467a9d10d1"
 
 - title: "P99 Latency: What It Means & How to Fix It"
-  excerpt: "P99 latency measures the slowest 1% of your requests — a better health signal than averages for catching tail latency issues in production."
+  excerpt: "P99 latency measures the slowest 1% of your requests, a better health signal than averages for catching tail latency issues in production."
   readTime: 7 min
   tags: [SRE, Observability, Latency, Performance, Redis]
   date: 2026-04-07

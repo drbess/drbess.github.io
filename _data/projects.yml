@@ -1,7 +1,7 @@
 - name: The Observability Stack
   stack: [Loki, Tempo, Grafana, OpenTelemetry, Helm]
   problem: Fragmented logging and tracing across multiple vendor tools made cross-service debugging slow and expensive.
-  outcome: In-progress — unifying logs, metrics, and traces under a single Grafana experience for personal infrastructure.
+  outcome: In progress, unifying logs, metrics, and traces under a single Grafana experience for personal infrastructure.
   links:
     github: https://github.com/srechamp/obs-stack
 
